@@ -1,15 +1,15 @@
 {
   "version": "17",
-  "updated_at": "2026-11-28T20:42:17.247570+00:00",
-  "total_immo": 4365,
-  "total_voyage": 782,
+  "updated_at": "2026-11-29T01:40:32.409597+00:00",
+  "total_immo": 4374,
+  "total_voyage": 815,
   "purge_stats": {
-    "tested": 246,
+    "tested": 776,
     "removed_dead": 5,
     "removed_stale": 0,
-    "retained_total": 5147,
-    "duration_sec": 9.7,
-    "checked_at": "2026-11-28T20:42:17.414826+00:00"
+    "retained_total": 5189,
+    "duration_sec": 24.8,
+    "checked_at": "2026-11-29T01:40:32.576974+00:00"
   },
   "cities": [
     {
@@ -25,7 +25,7 @@
       "expat_count": 1,
       "rent_count": 160,
       "buy_count": 172,
-      "updated_at": "2026-11-28T20:42:09.341319+00:00"
+      "updated_at": "2026-11-29T01:40:24.505553+00:00"
     },
     {
       "slug": "paris",
@@ -70,7 +70,7 @@
       "expat_count": 0,
       "rent_count": 4,
       "buy_count": 106,
-      "updated_at": "2026-11-28T20:42:05.439464+00:00"
+      "updated_at": "2026-11-29T01:40:20.892217+00:00"
     },
     {
       "slug": "guadeloupe",
@@ -85,7 +85,7 @@
       "expat_count": 0,
       "rent_count": 44,
       "buy_count": 229,
-      "updated_at": "2026-11-28T20:42:06.620366+00:00"
+      "updated_at": "2026-11-29T01:40:21.864184+00:00"
     },
     {
       "slug": "martinique",
@@ -125,12 +125,12 @@
       "flag": "🇪🇸",
       "lat": 40.4168,
       "lon": -3.7038,
-      "count": 291,
+      "count": 305,
       "local_count": 61,
-      "expat_count": 230,
-      "rent_count": 230,
+      "expat_count": 244,
+      "rent_count": 244,
       "buy_count": 61,
-      "updated_at": "2026-11-28T20:42:14.099006+00:00"
+      "updated_at": "2026-11-29T01:40:28.920592+00:00"
     },
     {
       "slug": "barcelone",
@@ -145,7 +145,7 @@
       "expat_count": 171,
       "rent_count": 171,
       "buy_count": 24,
-      "updated_at": "2026-11-28T20:42:10.814436+00:00"
+      "updated_at": "2026-11-29T01:40:26.141434+00:00"
     },
     {
       "slug": "lisbonne",
@@ -275,11 +275,11 @@
       "flag": "🇧🇷",
       "lat": -22.9068,
       "lon": -43.1729,
-      "count": 717,
-      "local_count": 709,
+      "count": 713,
+      "local_count": 705,
       "expat_count": 8,
-      "rent_count": 373,
-      "buy_count": 344,
+      "rent_count": 371,
+      "buy_count": 342,
       "updated_at": "2026-11-28T19:13:19.309931+00:00"
     },
     {
@@ -290,10 +290,10 @@
       "flag": "🇯🇵",
       "lat": 35.6762,
       "lon": 139.6503,
-      "count": 141,
-      "local_count": 132,
+      "count": 140,
+      "local_count": 131,
       "expat_count": 9,
-      "rent_count": 105,
+      "rent_count": 104,
       "buy_count": 36,
       "updated_at": "2026-11-28T19:13:26.903553+00:00"
     },
