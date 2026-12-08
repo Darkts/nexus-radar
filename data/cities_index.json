@@ -1,15 +1,15 @@
 {
   "version": "17",
-  "updated_at": "2026-12-08T08:27:50.935110+00:00",
-  "total_immo": 4343,
-  "total_voyage": 1022,
+  "updated_at": "2026-12-08T20:43:21.096694+00:00",
+  "total_immo": 4316,
+  "total_voyage": 931,
   "purge_stats": {
-    "tested": 1215,
-    "removed_dead": 23,
-    "removed_stale": 0,
-    "retained_total": 5365,
-    "duration_sec": 46.7,
-    "checked_at": "2026-12-08T08:27:51.105976+00:00"
+    "tested": 144,
+    "removed_dead": 0,
+    "removed_stale": 154,
+    "retained_total": 5247,
+    "duration_sec": 6.6,
+    "checked_at": "2026-12-08T20:43:21.274648+00:00"
   },
   "cities": [
     {
@@ -20,12 +20,12 @@
       "flag": "🇫🇷",
       "lat": 48.6921,
       "lon": 6.1844,
-      "count": 320,
-      "local_count": 320,
+      "count": 310,
+      "local_count": 310,
       "expat_count": 0,
-      "rent_count": 153,
-      "buy_count": 167,
-      "updated_at": "2026-12-08T08:27:42.581631+00:00"
+      "rent_count": 142,
+      "buy_count": 168,
+      "updated_at": "2026-12-08T20:43:12.871939+00:00"
     },
     {
       "slug": "paris",
@@ -70,7 +70,7 @@
       "expat_count": 0,
       "rent_count": 5,
       "buy_count": 167,
-      "updated_at": "2026-12-08T08:27:38.960968+00:00"
+      "updated_at": "2026-12-08T20:43:09.021451+00:00"
     },
     {
       "slug": "guadeloupe",
@@ -85,7 +85,7 @@
       "expat_count": 0,
       "rent_count": 123,
       "buy_count": 264,
-      "updated_at": "2026-12-08T08:27:39.987598+00:00"
+      "updated_at": "2026-12-08T20:43:10.002551+00:00"
     },
     {
       "slug": "martinique",
@@ -125,12 +125,12 @@
       "flag": "🇪🇸",
       "lat": 40.4168,
       "lon": -3.7038,
-      "count": 301,
+      "count": 284,
       "local_count": 57,
-      "expat_count": 244,
-      "rent_count": 244,
+      "expat_count": 227,
+      "rent_count": 227,
       "buy_count": 57,
-      "updated_at": "2026-12-08T08:27:47.477888+00:00"
+      "updated_at": "2026-12-08T20:43:17.480101+00:00"
     },
     {
       "slug": "barcelone",
