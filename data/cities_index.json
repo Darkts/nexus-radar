@@ -1,15 +1,15 @@
 {
   "version": "17",
-  "updated_at": "2026-12-17T03:39:52.206442+00:00",
-  "total_immo": 4259,
-  "total_voyage": 808,
+  "updated_at": "2026-12-17T05:44:27.517161+00:00",
+  "total_immo": 4232,
+  "total_voyage": 838,
   "purge_stats": {
-    "tested": 0,
-    "removed_dead": 0,
-    "removed_stale": 271,
-    "retained_total": 5067,
-    "duration_sec": 0.1,
-    "checked_at": "2026-12-17T03:39:52.418399+00:00"
+    "tested": 1154,
+    "removed_dead": 29,
+    "removed_stale": 0,
+    "retained_total": 5070,
+    "duration_sec": 36.3,
+    "checked_at": "2026-12-17T05:44:27.634560+00:00"
   },
   "cities": [
     {
@@ -20,12 +20,12 @@
       "flag": "🇫🇷",
       "lat": 48.6921,
       "lon": 6.1844,
-      "count": 315,
-      "local_count": 315,
+      "count": 316,
+      "local_count": 316,
       "expat_count": 0,
       "rent_count": 146,
-      "buy_count": 169,
-      "updated_at": "2026-12-17T03:39:27.306840+00:00"
+      "buy_count": 170,
+      "updated_at": "2026-12-17T05:44:19.934962+00:00"
     },
     {
       "slug": "paris",
@@ -70,7 +70,7 @@
       "expat_count": 0,
       "rent_count": 5,
       "buy_count": 169,
-      "updated_at": "2026-12-17T03:39:26.019592+00:00"
+      "updated_at": "2026-12-17T05:44:16.185613+00:00"
     },
     {
       "slug": "guadeloupe",
@@ -80,12 +80,12 @@
       "flag": "🇬🇵",
       "lat": 16.265,
       "lon": -61.551,
-      "count": 258,
-      "local_count": 258,
+      "count": 259,
+      "local_count": 259,
       "expat_count": 0,
       "rent_count": 64,
-      "buy_count": 194,
-      "updated_at": "2026-12-17T03:39:27.837696+00:00"
+      "buy_count": 195,
+      "updated_at": "2026-12-17T05:44:16.962367+00:00"
     },
     {
       "slug": "martinique",
@@ -110,11 +110,11 @@
       "flag": "🇷🇪",
       "lat": -20.8821,
       "lon": 55.4507,
-      "count": 166,
-      "local_count": 166,
+      "count": 145,
+      "local_count": 145,
       "expat_count": 0,
-      "rent_count": 67,
-      "buy_count": 99,
+      "rent_count": 59,
+      "buy_count": 86,
       "updated_at": "2026-12-17T03:39:29.762691+00:00"
     },
     {
@@ -125,12 +125,12 @@
       "flag": "🇪🇸",
       "lat": 40.4168,
       "lon": -3.7038,
-      "count": 302,
+      "count": 304,
       "local_count": 54,
-      "expat_count": 248,
-      "rent_count": 248,
+      "expat_count": 250,
+      "rent_count": 250,
       "buy_count": 54,
-      "updated_at": "2026-12-17T03:39:34.220071+00:00"
+      "updated_at": "2026-12-17T05:44:24.216503+00:00"
     },
     {
       "slug": "barcelone",
@@ -170,10 +170,10 @@
       "flag": "🇬🇧",
       "lat": 51.5074,
       "lon": -0.1278,
-      "count": 378,
-      "local_count": 221,
+      "count": 377,
+      "local_count": 220,
       "expat_count": 157,
-      "rent_count": 346,
+      "rent_count": 345,
       "buy_count": 32,
       "updated_at": "2026-12-17T03:39:34.177057+00:00"
     },
@@ -185,12 +185,12 @@
       "flag": "🇮🇹",
       "lat": 41.9028,
       "lon": 12.4964,
-      "count": 162,
+      "count": 163,
       "local_count": 21,
-      "expat_count": 141,
-      "rent_count": 141,
+      "expat_count": 142,
+      "rent_count": 142,
       "buy_count": 21,
-      "updated_at": "2026-12-17T03:39:39.036035+00:00"
+      "updated_at": "2026-12-17T05:44:21.585016+00:00"
     },
     {
       "slug": "athenes",
@@ -275,11 +275,11 @@
       "flag": "🇧🇷",
       "lat": -22.9068,
       "lon": -43.1729,
-      "count": 474,
-      "local_count": 463,
+      "count": 466,
+      "local_count": 455,
       "expat_count": 11,
-      "rent_count": 294,
-      "buy_count": 180,
+      "rent_count": 288,
+      "buy_count": 178,
       "updated_at": "2026-12-17T03:39:43.892139+00:00"
     },
     {
@@ -290,11 +290,11 @@
       "flag": "🇯🇵",
       "lat": 35.6762,
       "lon": 139.6503,
-      "count": 150,
-      "local_count": 139,
+      "count": 148,
+      "local_count": 137,
       "expat_count": 11,
-      "rent_count": 99,
-      "buy_count": 51,
+      "rent_count": 98,
+      "buy_count": 50,
       "updated_at": "2026-12-17T03:39:48.967919+00:00"
     },
     {
