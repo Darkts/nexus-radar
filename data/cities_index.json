@@ -1,15 +1,15 @@
 {
   "version": "17",
-  "updated_at": "2026-12-20T20:44:05.010144+00:00",
-  "total_immo": 4923,
-  "total_voyage": 1291,
+  "updated_at": "2026-12-20T23:52:42.848423+00:00",
+  "total_immo": 4944,
+  "total_voyage": 1321,
   "purge_stats": {
-    "tested": 442,
-    "removed_dead": 4,
+    "tested": 53,
+    "removed_dead": 0,
     "removed_stale": 0,
-    "retained_total": 6214,
-    "duration_sec": 13.5,
-    "checked_at": "2026-12-20T20:44:05.137385+00:00"
+    "retained_total": 6265,
+    "duration_sec": 2.5,
+    "checked_at": "2026-12-20T23:52:43.035954+00:00"
   },
   "cities": [
     {
@@ -25,7 +25,7 @@
       "expat_count": 0,
       "rent_count": 149,
       "buy_count": 164,
-      "updated_at": "2026-12-20T20:43:53.850818+00:00"
+      "updated_at": "2026-12-20T23:52:31.976121+00:00"
     },
     {
       "slug": "paris",
@@ -65,12 +65,12 @@
       "flag": "🏝️",
       "lat": 18.0731,
       "lon": -63.0822,
-      "count": 156,
-      "local_count": 156,
+      "count": 160,
+      "local_count": 160,
       "expat_count": 0,
       "rent_count": 5,
-      "buy_count": 151,
-      "updated_at": "2026-12-20T20:43:49.257066+00:00"
+      "buy_count": 155,
+      "updated_at": "2026-12-20T23:52:28.456111+00:00"
     },
     {
       "slug": "guadeloupe",
@@ -80,12 +80,12 @@
       "flag": "🇬🇵",
       "lat": 16.265,
       "lon": -61.551,
-      "count": 347,
-      "local_count": 347,
+      "count": 354,
+      "local_count": 354,
       "expat_count": 0,
       "rent_count": 100,
-      "buy_count": 247,
-      "updated_at": "2026-12-20T20:43:50.507029+00:00"
+      "buy_count": 254,
+      "updated_at": "2026-12-20T23:52:29.179144+00:00"
     },
     {
       "slug": "martinique",
@@ -125,12 +125,12 @@
       "flag": "🇪🇸",
       "lat": 40.4168,
       "lon": -3.7038,
-      "count": 389,
+      "count": 399,
       "local_count": 55,
-      "expat_count": 334,
-      "rent_count": 334,
+      "expat_count": 344,
+      "rent_count": 344,
       "buy_count": 55,
-      "updated_at": "2026-12-20T20:44:00.491374+00:00"
+      "updated_at": "2026-12-20T23:52:38.508898+00:00"
     },
     {
       "slug": "barcelone",
