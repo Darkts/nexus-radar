@@ -1,15 +1,15 @@
 {
   "version": "17",
-  "updated_at": "2026-12-24T07:23:14.627773+00:00",
-  "total_immo": 5030,
-  "total_voyage": 1656,
+  "updated_at": "2026-12-24T14:58:58.941714+00:00",
+  "total_immo": 5029,
+  "total_voyage": 1618,
   "purge_stats": {
-    "tested": 0,
-    "removed_dead": 0,
-    "removed_stale": 78,
-    "retained_total": 6686,
-    "duration_sec": 0.1,
-    "checked_at": "2026-12-24T07:23:14.776257+00:00"
+    "tested": 1107,
+    "removed_dead": 8,
+    "removed_stale": 74,
+    "retained_total": 6647,
+    "duration_sec": 62.2,
+    "checked_at": "2026-12-24T14:58:59.062589+00:00"
   },
   "cities": [
     {
@@ -23,9 +23,9 @@
       "count": 320,
       "local_count": 320,
       "expat_count": 0,
-      "rent_count": 150,
-      "buy_count": 170,
-      "updated_at": "2026-12-24T07:23:03.105831+00:00"
+      "rent_count": 149,
+      "buy_count": 171,
+      "updated_at": "2026-12-24T14:58:48.295388+00:00"
     },
     {
       "slug": "paris",
@@ -70,7 +70,7 @@
       "expat_count": 0,
       "rent_count": 6,
       "buy_count": 157,
-      "updated_at": "2026-12-24T07:22:58.579807+00:00"
+      "updated_at": "2026-12-24T14:58:43.700044+00:00"
     },
     {
       "slug": "guadeloupe",
@@ -85,7 +85,7 @@
       "expat_count": 0,
       "rent_count": 114,
       "buy_count": 257,
-      "updated_at": "2026-12-24T07:22:59.663730+00:00"
+      "updated_at": "2026-12-24T14:58:44.803931+00:00"
     },
     {
       "slug": "martinique",
@@ -125,12 +125,12 @@
       "flag": "🇪🇸",
       "lat": 40.4168,
       "lon": -3.7038,
-      "count": 482,
+      "count": 489,
       "local_count": 58,
-      "expat_count": 424,
-      "rent_count": 424,
+      "expat_count": 431,
+      "rent_count": 431,
       "buy_count": 58,
-      "updated_at": "2026-12-24T07:23:09.089389+00:00"
+      "updated_at": "2026-12-24T14:58:54.098688+00:00"
     },
     {
       "slug": "barcelone",
@@ -275,11 +275,11 @@
       "flag": "🇧🇷",
       "lat": -22.9068,
       "lon": -43.1729,
-      "count": 664,
-      "local_count": 652,
-      "expat_count": 12,
-      "rent_count": 360,
-      "buy_count": 304,
+      "count": 656,
+      "local_count": 645,
+      "expat_count": 11,
+      "rent_count": 353,
+      "buy_count": 303,
       "updated_at": "2026-12-24T03:50:59.112226+00:00"
     },
     {
