@@ -1,15 +1,15 @@
 {
   "version": "17",
-  "updated_at": "2026-12-26T20:36:05.381479+00:00",
-  "total_immo": 4736,
-  "total_voyage": 1684,
+  "updated_at": "2026-12-27T00:02:03.072483+00:00",
+  "total_immo": 4732,
+  "total_voyage": 1685,
   "purge_stats": {
-    "tested": 1361,
-    "removed_dead": 15,
-    "removed_stale": 6,
-    "retained_total": 6420,
-    "duration_sec": 52.1,
-    "checked_at": "2026-12-26T20:36:05.513669+00:00"
+    "tested": 433,
+    "removed_dead": 1,
+    "removed_stale": 36,
+    "retained_total": 6417,
+    "duration_sec": 19.6,
+    "checked_at": "2026-12-27T00:02:03.190074+00:00"
   },
   "cities": [
     {
@@ -25,7 +25,7 @@
       "expat_count": 0,
       "rent_count": 147,
       "buy_count": 173,
-      "updated_at": "2026-12-26T20:35:53.900121+00:00"
+      "updated_at": "2026-12-27T00:01:54.636111+00:00"
     },
     {
       "slug": "paris",
@@ -70,7 +70,7 @@
       "expat_count": 0,
       "rent_count": 7,
       "buy_count": 156,
-      "updated_at": "2026-12-26T20:35:49.610345+00:00"
+      "updated_at": "2026-12-27T00:01:50.630231+00:00"
     },
     {
       "slug": "guadeloupe",
@@ -85,7 +85,7 @@
       "expat_count": 0,
       "rent_count": 113,
       "buy_count": 259,
-      "updated_at": "2026-12-26T20:35:50.636453+00:00"
+      "updated_at": "2026-12-27T00:01:51.544957+00:00"
     },
     {
       "slug": "martinique",
@@ -125,12 +125,12 @@
       "flag": "🇪🇸",
       "lat": 40.4168,
       "lon": -3.7038,
-      "count": 446,
+      "count": 443,
       "local_count": 59,
-      "expat_count": 387,
-      "rent_count": 387,
+      "expat_count": 384,
+      "rent_count": 384,
       "buy_count": 59,
-      "updated_at": "2026-12-26T20:36:00.509719+00:00"
+      "updated_at": "2026-12-27T00:01:59.114891+00:00"
     },
     {
       "slug": "barcelone",
@@ -190,7 +190,7 @@
       "expat_count": 200,
       "rent_count": 200,
       "buy_count": 21,
-      "updated_at": "2026-12-26T17:01:19.601585+00:00"
+      "updated_at": "2026-12-27T00:01:56.136528+00:00"
     },
     {
       "slug": "athenes",
@@ -275,10 +275,10 @@
       "flag": "🇧🇷",
       "lat": -22.9068,
       "lon": -43.1729,
-      "count": 543,
-      "local_count": 532,
+      "count": 542,
+      "local_count": 531,
       "expat_count": 11,
-      "rent_count": 294,
+      "rent_count": 293,
       "buy_count": 249,
       "updated_at": "2026-12-26T17:01:22.355079+00:00"
     },
