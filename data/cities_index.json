@@ -1,15 +1,15 @@
 {
   "version": "17",
-  "updated_at": "2027-01-01T22:54:08.660965+00:00",
-  "total_immo": 4843,
-  "total_voyage": 1666,
+  "updated_at": "2027-01-02T03:01:20.478069+00:00",
+  "total_immo": 4842,
+  "total_voyage": 1697,
   "purge_stats": {
-    "tested": 414,
-    "removed_dead": 1,
-    "removed_stale": 19,
-    "retained_total": 6509,
-    "duration_sec": 16.0,
-    "checked_at": "2027-01-01T22:54:08.784152+00:00"
+    "tested": 586,
+    "removed_dead": 3,
+    "removed_stale": 6,
+    "retained_total": 6539,
+    "duration_sec": 18.3,
+    "checked_at": "2027-01-02T03:01:20.614149+00:00"
   },
   "cities": [
     {
@@ -25,7 +25,7 @@
       "expat_count": 0,
       "rent_count": 145,
       "buy_count": 183,
-      "updated_at": "2027-01-01T22:53:59.773893+00:00"
+      "updated_at": "2027-01-02T03:01:09.416108+00:00"
     },
     {
       "slug": "paris",
@@ -70,7 +70,7 @@
       "expat_count": 0,
       "rent_count": 8,
       "buy_count": 160,
-      "updated_at": "2027-01-01T22:53:55.826958+00:00"
+      "updated_at": "2027-01-02T03:01:03.985517+00:00"
     },
     {
       "slug": "guadeloupe",
@@ -85,7 +85,7 @@
       "expat_count": 0,
       "rent_count": 150,
       "buy_count": 255,
-      "updated_at": "2027-01-01T22:53:56.688785+00:00"
+      "updated_at": "2027-01-02T03:01:05.363290+00:00"
     },
     {
       "slug": "martinique",
@@ -125,12 +125,12 @@
       "flag": "🇪🇸",
       "lat": 40.4168,
       "lon": -3.7038,
-      "count": 402,
+      "count": 404,
       "local_count": 57,
-      "expat_count": 345,
-      "rent_count": 345,
+      "expat_count": 347,
+      "rent_count": 347,
       "buy_count": 57,
-      "updated_at": "2027-01-01T22:54:05.013431+00:00"
+      "updated_at": "2027-01-02T03:01:15.946771+00:00"
     },
     {
       "slug": "barcelone",
@@ -170,10 +170,10 @@
       "flag": "🇬🇧",
       "lat": 51.5074,
       "lon": -0.1278,
-      "count": 483,
-      "local_count": 344,
+      "count": 480,
+      "local_count": 341,
       "expat_count": 139,
-      "rent_count": 445,
+      "rent_count": 442,
       "buy_count": 38,
       "updated_at": "2027-01-01T19:09:21.508082+00:00"
     },
